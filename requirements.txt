@@ -1,0 +1,24 @@
+# Core dependencies
+python-dotenv==1.0.1
+pydantic==2.10.6
+pydantic-settings==2.7.1
+
+# Transcrição de vídeo (WhisperX)
+# WhisperX requer torch instalado primeiro
+torch==2.5.1
+torchaudio==2.5.1
+whisperx==3.2.0
+
+# Processamento de PDF
+PyMuPDF==1.24.1
+
+# Embeddings e busca semântica
+sentence-transformers==3.3.1
+chromadb==0.5.23
+
+# MCP Server SDK
+mcp==1.1.2
+
+# Utilitários  
+tqdm==4.67.1
+numpy==1.26.4
